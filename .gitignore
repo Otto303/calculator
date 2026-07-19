@@ -1,0 +1,7 @@
+calculator
+*.o
+
+# Generated files
+src/parser/lex.yy.cc
+src/parser/location.hh
+src/parser/parser.tab.*
